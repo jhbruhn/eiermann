@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.5](https://github.com/jhbruhn/eiermann/compare/v2.1.4...v2.1.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** Flutter 3.50.4, Alpine 3.25, Typst 0.15.1 and package updates ([faa777b](https://github.com/jhbruhn/eiermann/commit/faa777b8aef063590e675655d00ec768d110b0b2))
+* **deps:** flutter_web_auth_2 6, Kotlin 2.5.0 toolchain, drop csv ([b235e69](https://github.com/jhbruhn/eiermann/commit/b235e69e17f6ef6f04b9c194c6f7e99485f6a2aa))
+* **deps:** zugvogel f75c010, PocketBase 0.43.3 ([c46985a](https://github.com/jhbruhn/eiermann/commit/c46985ab87a4717e9c68ddf44291804e02980212))
+
 ## [2.1.4](https://github.com/jhbruhn/eiermann/compare/v2.1.3...v2.1.4) (2026-11-15)
 
 
