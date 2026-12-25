@@ -1694,8 +1694,8 @@ packages:
     dependency: transitive
     description:
       path: "packages/zugvogel_core"
-      ref: a1c55612c488861f9800424efa594e9f3d77c737
-      resolved-ref: a1c55612c488861f9800424efa594e9f3d77c737
+      ref: f75c010add3d638371665fbf04070acfbe27a546
+      resolved-ref: f75c010add3d638371665fbf04070acfbe27a546
       url: "https://github.com/jhbruhn/zugvogel.git"
     source: git
     version: "0.1.0"
@@ -1703,8 +1703,8 @@ packages:
     dependency: transitive
     description:
       path: "packages/zugvogel_data"
-      ref: a1c55612c488861f9800424efa594e9f3d77c737
-      resolved-ref: a1c55612c488861f9800424efa594e9f3d77c737
+      ref: f75c010add3d638371665fbf04070acfbe27a546
+      resolved-ref: f75c010add3d638371665fbf04070acfbe27a546
       url: "https://github.com/jhbruhn/zugvogel.git"
     source: git
     version: "0.1.0"
@@ -1712,8 +1712,8 @@ packages:
     dependency: transitive
     description:
       path: "packages/zugvogel_pb_client"
-      ref: a1c55612c488861f9800424efa594e9f3d77c737
-      resolved-ref: a1c55612c488861f9800424efa594e9f3d77c737
+      ref: f75c010add3d638371665fbf04070acfbe27a546
+      resolved-ref: f75c010add3d638371665fbf04070acfbe27a546
       url: "https://github.com/jhbruhn/zugvogel.git"
     source: git
     version: "0.1.0"
@@ -1721,8 +1721,8 @@ packages:
     dependency: transitive
     description:
       path: "packages/zugvogel_ui"
-      ref: a1c55612c488861f9800424efa594e9f3d77c737
-      resolved-ref: a1c55612c488861f9800424efa594e9f3d77c737
+      ref: f75c010add3d638371665fbf04070acfbe27a546
+      resolved-ref: f75c010add3d638371665fbf04070acfbe27a546
       url: "https://github.com/jhbruhn/zugvogel.git"
     source: git
     version: "0.1.0"
