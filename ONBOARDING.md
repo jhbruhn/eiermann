@@ -29,7 +29,7 @@ part you cannot reconstruct from the code.
 
 ## Running it
 
-You need Docker and Flutter (3.50.0 / Dart 3.14 — the same version as
+You need Docker and Flutter (3.50.4 / Dart 3.14 — the same version as
 federfall, deliberately in lockstep).
 
 There are two ways to run it, and the difference matters.

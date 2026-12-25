@@ -24,12 +24,12 @@ dependencies:
   zugvogel_core:
     git:
       url: https://github.com/jhbruhn/zugvogel.git
-      ref: f75c010add3d638371665fbf04070acfbe27a546
+      ref: 0392969464a656ef7adfd8228a041968292277e4
       path: packages/zugvogel_core
   zugvogel_data:
     git:
       url: https://github.com/jhbruhn/zugvogel.git
-      ref: f75c010add3d638371665fbf04070acfbe27a546
+      ref: 0392969464a656ef7adfd8228a041968292277e4
       path: packages/zugvogel_data
 
 dev_dependencies:
