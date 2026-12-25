@@ -28,7 +28,7 @@ val hasReleaseKey =
 android {
     namespace = "de.jhbruhn.eiermann"
     // 37, above Flutter's own 36: `flutter_secure_storage` 11 publishes AAR
-    // metadata demanding it. API 37 is a stable platform and within AGP 9.3.1's
+    // metadata demanding it. API 37 is a stable platform and within AGP 9.4.1's
     // recommended range. Only the compile SDK moves; targetSdk stays Flutter's,
     // so no runtime behaviour changes with it. Drop back to
     // `flutter.compileSdkVersion` once Flutter's default reaches 37.
